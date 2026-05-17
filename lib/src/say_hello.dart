@@ -1,8 +1,4 @@
 
 String sayHello(String name){
-  return "Hello $name";
-}
-
-void sample(){
-  
+  return "Hello $name, Nice To See You!";
 }
